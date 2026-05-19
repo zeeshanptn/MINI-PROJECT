@@ -1,0 +1,16 @@
+# Models
+*.pt
+
+# Datasets
+*.csv
+data/
+
+# Frontend build
+frontend/dist/
+
+# Logs
+*.log
+logs/
+
+# Node
+node_modules/
